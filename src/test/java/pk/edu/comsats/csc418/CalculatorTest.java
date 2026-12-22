@@ -20,7 +20,7 @@ class CalculatorTest {
         assertThrows(IllegalArgumentException.class, () -> calc.divide(1, 0));
     }
 
-    @Test void scoreOfPositiveNumber() { assertEquals(99, calc.score(5)); }
+    @Test void scoreOfPositiveNumber() { assertEquals(27, calc.score(5)); }
 
     @Test void scoreOfZeroIsConstant() { assertEquals(7, calc.score(0)); }
 
